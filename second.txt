@@ -1,1 +1,2 @@
-second file is here 
+second file is here
+here is some new information
